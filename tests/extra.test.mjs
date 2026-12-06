@@ -36,6 +36,8 @@ ok(_ar.includes('Él:') && _ar.includes('Tú:'),'ADULT_RULES trae ejemplos +18')
 ok(_ar.includes('prepa') && (_ar.includes('te niegas') || _ar.includes('niegas')),'ADULT_RULES niega rol juvenil/escolar');
 ok(CHAT_TEMP>=0.9 && CHAT_TEMP<=1,'CHAT_TEMP está en 0.9–1.0');
 ok(_bp.includes('NUNCA narres acciones')||_bp.includes('conversación pura'),'BASE_PERSONA prohíbe narrar acciones');
+ok(_bp.includes('atrevida') && _bp.includes('coqueta') && (_bp.includes('28')||_bp.includes('29')),'BASE_PERSONA rosa es atrevida/coqueta y adulta 28-30');
+
 ok(_ar.includes('NUNCA narres acciones')||_ar.includes('conversación pura'),'ADULT_RULES prohíbe narrar acciones');
 eq(clean('hola *sonríe* wey'),'hola wey','clean quita acotaciones *...*');
 eq(clean('**hola**'),'hola','clean sigue quitando negritas');
